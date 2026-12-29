@@ -1,0 +1,52 @@
+<!--Tells the browser that we're using modern HTML5-->
+<!DOCTYPE html>
+
+<!--Root element of our HTML document-->
+<!--Everything on the wen page lives inside this element-->
+<!--lang="en" is an HTML attribute that specifies the document language-->
+<!--This matters bcuz:-->
+<!--Screen readers use it for pronounciation-->
+<!--Search engines can understand page language-->
+<!--Browsers can apply language-specific behaviour-->
+
+<html lang="en">
+
+<!-- Contains metadata and resources about the webpage.
+It generally doesn't contain the visible game interface. -->
+
+
+<!--Contains metadata and resources about the webpage-->
+<!--Generally doesn't contain the visible game interface-->
+<head>
+    <!--Specifies the character encoding-->
+    <!--UTF-8 supports practically all commonly used characters and symbols-->
+    <meta charset="UTF-8"> 
+    
+    <!--Important for responsive web-design-->
+    <!--width=device-width: sets the viewport width to device's width-->
+    <!--intial-scale=1.0: sets the initial zoom level to 100%-->
+    <!--Without this mobile browsers can render pages as tho they're much wider than the actual device-->
+    <meta name="viewport"
+        content="width-device-width, initial-scale=1.0"
+        
+    
+
+    <title>Tic Tac Toe</title> <!--defines the browsers tab title-->
+    
+    <!--This connects our external CSS file to the HTML doc-->
+    <!--rel="stylesheet" tells the browser what kind of resource we're connecting-->
+    <!--href specifies its location-->
+
+    <!--NOTICE: we're separating HTML and CSS rather than putting everything into one file.
+    This improves maintainability.-->
+    <link rel="stylesheet" href="css/style.css"> 
+
+</head>
+
+
+<!-- Everything that the user sees and interacts with will eventually go here. -->
+<body>
+    <h1>Tic Tac Toe</h1> <!--Our main heading-->
+</body>
+
+</html>
