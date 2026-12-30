@@ -1,0 +1,35 @@
+/*
+UNIVERSAL SELECTOR
+selects every element on the webpage
+*/
+*{
+    margin: 0; /*removes the default external spacing around elements*/
+    padding: 0; /*removes the default internal spacing*/
+    
+    /*Normally, an element's total width is:
+    width = Content + padding + border
+
+    With border-box:
+    Width = Total specified width
+    This makes calculations much easier
+    */
+    box-sizing: border-box; 
+}
+
+/*
+ROOT DOCUMENT STYLES
+*/
+body{
+    
+    background-color: #111111; /*Sets the page bg*/
+    color: #ffffff; /*sets the default text color inherited by child elements*/
+
+    font-style: Arial, sans-serif; /*sets the preferred font*/
+
+
+    /*vh means viewport height
+    100vh means 100% of the viewport height.
+    We're ensuring the body fills the screen vertically, even when there isn't much content
+    */
+    min-height: 100vh; 
+}
